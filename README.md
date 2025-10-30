@@ -1,4 +1,4 @@
-# A Transformer-based module for longitudinally robust brain age estimation
+# Enhancing Brain Age Estimation with a Transformer Add-on Incorporating a Longitudinal Consistency Prior
 
 ## Getting Started
 
@@ -51,7 +51,7 @@ python bias_correction/coles_bias_correction.py
 
 ## Citation
 
-If you use this codebase in your research, please cite the article 'A Transformer-based module for longitudinally robust brain age estimation'.
+If you use this codebase in your research, please cite the article 'Enhancing Brain Age Estimation with a Transformer Add-on Incorporating a Longitudinal Consistency Prior'.
 
 ## License
 
